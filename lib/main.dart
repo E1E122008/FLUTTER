@@ -39,9 +39,9 @@ class _SensorPageState extends State<SensorPage> {
   int mq135 = 0;
 
   // Konfigurasi endpoint
-  String baseIp = '10.248.7.55';
+  String baseIp = '10.248.7.2';
   final TextEditingController _ipController =
-      TextEditingController(text: '10.248.7.55');
+      TextEditingController(text: '10.248.7.2');
 
   bool _isLoading = false;
   DateTime? _lastUpdated;
